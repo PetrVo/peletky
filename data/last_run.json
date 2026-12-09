@@ -1,5 +1,5 @@
 {
- "finished": "2026-12-08T16:39:37+00:00",
+ "finished": "2026-12-09T18:56:11+00:00",
  "results": {
   "ddl-paleta": {
    "ok": true,
@@ -22,19 +22,16 @@
    "in_stock": false
   },
   "rvf-paleta": {
-   "ok": true,
-   "price_t": 13324.0,
-   "in_stock": true
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "kohut-paleta": {
-   "ok": true,
-   "price_t": 12890.0,
-   "in_stock": null
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "kohut-foukane": {
-   "ok": true,
-   "price_t": 11890.0,
-   "in_stock": null
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "optimtop-paleta": {
    "ok": true,
