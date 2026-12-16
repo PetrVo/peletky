@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:07:30+00:00",
+ "updated": "2026-12-16T15:57:23+00:00",
  "products": {
   "lukapelet": "A1 EN+ Lukapelet SMRK",
   "mm_royal": "MM Royal dřevěné pelety A1"
@@ -118,12 +118,14 @@
    "in_stock": true
   },
   "havlicek-paleta": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "price_t": 15332.0,
+   "in_stock": true
   },
   "havlicek-pytel": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "price_t": 15267.0,
+   "in_stock": true
   },
   "ebesta-pytel": {
    "ok": true,
@@ -131,16 +133,19 @@
    "in_stock": false
   },
   "rvf-paleta": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "price_t": 13324.0,
+   "in_stock": true
   },
   "kohut-paleta": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "price_t": 12890.0,
+   "in_stock": null
   },
   "kohut-foukane": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "price_t": 11890.0,
+   "in_stock": null
   },
   "optimtop-paleta": {
    "ok": true,
@@ -3736,6 +3741,34 @@
   },
   {
    "date": "2026-12-16",
+   "source_id": "havlicek-paleta",
+   "shop": "Havlíček truhlářství",
+   "product": "lukapelet",
+   "pack": "paleta",
+   "unit_kg": 1050.0,
+   "price": 16099.0,
+   "price_kg": 15.33,
+   "price_t": 15332.0,
+   "price_bag": 230.0,
+   "delivery_included": false,
+   "url": "https://shop.fa-havlicek.cz/pelety-lukapelet-en-plus-a1--paleta-1050kg/"
+  },
+  {
+   "date": "2026-12-16",
+   "source_id": "havlicek-pytel",
+   "shop": "Havlíček truhlářství",
+   "product": "lukapelet",
+   "pack": "pytel",
+   "unit_kg": 15.0,
+   "price": 229.0,
+   "price_kg": 15.27,
+   "price_t": 15267.0,
+   "price_bag": 229.0,
+   "delivery_included": false,
+   "url": "https://shop.fa-havlicek.cz/pelety-lukapelet-en-plus-a1--baleni-15kg/"
+  },
+  {
+   "date": "2026-12-16",
    "source_id": "bauhaus-pytel",
    "shop": "Bauhaus",
    "product": "mm_royal",
@@ -3792,6 +3825,34 @@
   },
   {
    "date": "2026-12-16",
+   "source_id": "kohut-foukane",
+   "shop": "Kohoutova paliva",
+   "product": "mm_royal",
+   "pack": "foukané",
+   "unit_kg": 1.0,
+   "price": 11.89,
+   "price_kg": 11.89,
+   "price_t": 11890.0,
+   "price_bag": 178.0,
+   "delivery_included": false,
+   "url": "https://www.kohutovypaliva.cz/pelety/pelety-mm-royal-en-plus-a1/"
+  },
+  {
+   "date": "2026-12-16",
+   "source_id": "kohut-paleta",
+   "shop": "Kohoutova paliva",
+   "product": "mm_royal",
+   "pack": "paleta",
+   "unit_kg": 1.0,
+   "price": 12.89,
+   "price_kg": 12.89,
+   "price_t": 12890.0,
+   "price_bag": 193.0,
+   "delivery_included": false,
+   "url": "https://www.kohutovypaliva.cz/pelety/pelety-mm-royal-en-plus-a1/"
+  },
+  {
+   "date": "2026-12-16",
    "source_id": "okpaliva-paleta",
    "shop": "OK paliva",
    "product": "mm_royal",
@@ -3817,6 +3878,20 @@
    "price_bag": 200.0,
    "delivery_included": true,
    "url": "https://www.optimtop.cz/drevene-pelety-mm-royal-pellets-enplus-a1-1050-kg/"
+  },
+  {
+   "date": "2026-12-16",
+   "source_id": "rvf-paleta",
+   "shop": "RVF",
+   "product": "mm_royal",
+   "pack": "paleta",
+   "unit_kg": 1050.0,
+   "price": 13990.0,
+   "price_kg": 13.32,
+   "price_t": 13324.0,
+   "price_bag": 200.0,
+   "delivery_included": false,
+   "url": "https://www.rvf.eu/drevene-pelety-mm-royal-pellets-enplus-a1-1050-kg/"
   }
  ]
 }
